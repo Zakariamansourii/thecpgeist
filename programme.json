@@ -1,0 +1,1494 @@
+{
+  "version": 1,
+  "origin": "Programme transmis directement par l’utilisateur dans la conversation.",
+  "subjects": [
+    {
+      "id": "s0",
+      "name": "Mathématiques",
+      "chapters": [
+        {
+          "id": "math-c01",
+          "number": 1,
+          "period": "Première période",
+          "title": "Éléments de logique",
+          "courses": [
+            {
+              "code": "math-c01-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Éléments de logique",
+              "courseNumber": 1,
+              "title": "Vocabulaire ensembliste et éléments de logique.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c02",
+          "number": 2,
+          "period": "Première période",
+          "title": "Réels et complexes",
+          "courses": [
+            {
+              "code": "math-c02-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Réels et complexes",
+              "courseNumber": 1,
+              "title": "Nombres complexes – calculs algébriques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c02-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Réels et complexes",
+              "courseNumber": 2,
+              "title": "Applications géométriques des nombres complexes.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c02-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Réels et complexes",
+              "courseNumber": 3,
+              "title": "Compléments de calcul algébrique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c02-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Réels et complexes",
+              "courseNumber": 4,
+              "title": "Nombres réels – ordre, intervalles, bornes, sup et inf, densité.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c03",
+          "number": 3,
+          "period": "Première période",
+          "title": "Suites numériques",
+          "courses": [
+            {
+              "code": "math-c03-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 1,
+              "title": "Généralités sur les suites numériques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c03-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 2,
+              "title": "Limites et convergence des suites.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c03-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 3,
+              "title": "Théorèmes de convergence et de divergence.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c03-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 4,
+              "title": "Suites arithmétiques et géométriques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c03-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 5,
+              "title": "Suites arithmético-géométriques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c03-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Suites numériques",
+              "courseNumber": 6,
+              "title": "Suites récurrentes linéaires d'ordre 2.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c04",
+          "number": 4,
+          "period": "Première période",
+          "title": "Fonctions de la variable réelle",
+          "courses": [
+            {
+              "code": "math-c04-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 1,
+              "title": "Vocabulaire général.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 2,
+              "title": "Limites et continuité.",
+              "initialStatus": "progress"
+            },
+            {
+              "code": "math-c04-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 3,
+              "title": "Dérivation.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 4,
+              "title": "Suites récurrentes.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 5,
+              "title": "Fonctions usuelles.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 6,
+              "title": "Fonctions convexes.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l07",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 7,
+              "title": "Primitives et équations différentielles linéaires – notions générales.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l08",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 8,
+              "title": "Calcul de primitives.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c04-l09",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Fonctions de la variable réelle",
+              "courseNumber": 9,
+              "title": "Équations différentielles linéaires.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c05",
+          "number": 5,
+          "period": "Première période",
+          "title": "Introduction à l’algèbre",
+          "courses": [
+            {
+              "code": "math-c05-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Introduction à l’algèbre",
+              "courseNumber": 1,
+              "title": "Arithmétique des entiers.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c05-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Introduction à l’algèbre",
+              "courseNumber": 2,
+              "title": "Vocabulaire relatif aux structures algébriques usuelles.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c05-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Introduction à l’algèbre",
+              "courseNumber": 3,
+              "title": "Structures d’anneau et de corps.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c05-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Introduction à l’algèbre",
+              "courseNumber": 4,
+              "title": "Calcul matriciel.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c05-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Introduction à l’algèbre",
+              "courseNumber": 5,
+              "title": "Systèmes d’équations linéaires.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c06",
+          "number": 6,
+          "period": "Première période",
+          "title": "Polynômes et fractions rationnelles",
+          "courses": [
+            {
+              "code": "math-c06-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 1,
+              "title": "Division euclidienne et divisibilité des polynômes.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 2,
+              "title": "PGCD, PPCM et relation de Bézout.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 3,
+              "title": "Racines et multiplicités.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 4,
+              "title": "Factorisation et polynômes irréductibles.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 5,
+              "title": "Dérivation formelle des polynômes.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 6,
+              "title": "Interpolation de Lagrange.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l07",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 7,
+              "title": "Fractions rationnelles.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c06-l08",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Première période",
+              "chapterId": "math-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Polynômes et fractions rationnelles",
+              "courseNumber": 8,
+              "title": "Décomposition en éléments simples.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c07",
+          "number": 7,
+          "period": "Deuxième période",
+          "title": "Développements limités et calcul asymptotique",
+          "courses": [
+            {
+              "code": "math-c07-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c07",
+              "chapterNumber": 7,
+              "chapterTitle": "Développements limités et calcul asymptotique",
+              "courseNumber": 1,
+              "title": "Développements limités.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c07-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c07",
+              "chapterNumber": 7,
+              "chapterTitle": "Développements limités et calcul asymptotique",
+              "courseNumber": 2,
+              "title": "Développements limités usuels.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c07-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c07",
+              "chapterNumber": 7,
+              "chapterTitle": "Développements limités et calcul asymptotique",
+              "courseNumber": 3,
+              "title": "Opérations sur les développements limités.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c07-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c07",
+              "chapterNumber": 7,
+              "chapterTitle": "Développements limités et calcul asymptotique",
+              "courseNumber": 4,
+              "title": "Calcul asymptotique des suites et des fonctions.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c07-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c07",
+              "chapterNumber": 7,
+              "chapterTitle": "Développements limités et calcul asymptotique",
+              "courseNumber": 5,
+              "title": "Équivalents et comparaisons asymptotiques.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c08",
+          "number": 8,
+          "period": "Deuxième période",
+          "title": "Espaces vectoriels",
+          "courses": [
+            {
+              "code": "math-c08-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 1,
+              "title": "Généralités sur les espaces vectoriels.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 2,
+              "title": "Sous-espaces vectoriels.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 3,
+              "title": "Espaces vectoriels de dimension finie.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 4,
+              "title": "Bases et dimension.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 5,
+              "title": "Applications linéaires.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 6,
+              "title": "Formes linéaires et hyperplans.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c08-l07",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c08",
+              "chapterNumber": 8,
+              "chapterTitle": "Espaces vectoriels",
+              "courseNumber": 7,
+              "title": "Sous-espaces affines d’un espace vectoriel.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c09",
+          "number": 9,
+          "period": "Deuxième période",
+          "title": "Matrices",
+          "courses": [
+            {
+              "code": "math-c09-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c09",
+              "chapterNumber": 9,
+              "chapterTitle": "Matrices",
+              "courseNumber": 1,
+              "title": "Matrice d’une application linéaire dans des bases.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c09-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c09",
+              "chapterNumber": 9,
+              "chapterTitle": "Matrices",
+              "courseNumber": 2,
+              "title": "Application linéaire canoniquement associée à une matrice.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c09-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c09",
+              "chapterNumber": 9,
+              "chapterTitle": "Matrices",
+              "courseNumber": 3,
+              "title": "Matrices de passage et changements de bases.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c09-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c09",
+              "chapterNumber": 9,
+              "chapterTitle": "Matrices",
+              "courseNumber": 4,
+              "title": "Équivalence et similitude des matrices.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c10",
+          "number": 10,
+          "period": "Deuxième période",
+          "title": "Groupe symétrique et déterminants",
+          "courses": [
+            {
+              "code": "math-c10-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c10",
+              "chapterNumber": 10,
+              "chapterTitle": "Groupe symétrique et déterminants",
+              "courseNumber": 1,
+              "title": "Groupe symétrique et permutations.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c10-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c10",
+              "chapterNumber": 10,
+              "chapterTitle": "Groupe symétrique et déterminants",
+              "courseNumber": 2,
+              "title": "Déterminants.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c11",
+          "number": 11,
+          "period": "Deuxième période",
+          "title": "Espaces préhilbertiens réels",
+          "courses": [
+            {
+              "code": "math-c11-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c11",
+              "chapterNumber": 11,
+              "chapterTitle": "Espaces préhilbertiens réels",
+              "courseNumber": 1,
+              "title": "Produit scalaire et norme associée.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c11-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c11",
+              "chapterNumber": 11,
+              "chapterTitle": "Espaces préhilbertiens réels",
+              "courseNumber": 2,
+              "title": "Orthogonalité.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c11-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c11",
+              "chapterNumber": 11,
+              "chapterTitle": "Espaces préhilbertiens réels",
+              "courseNumber": 3,
+              "title": "Projection orthogonale sur un sous-espace vectoriel de dimension finie.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c11-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c11",
+              "chapterNumber": 11,
+              "chapterTitle": "Espaces préhilbertiens réels",
+              "courseNumber": 4,
+              "title": "Géométrie affine euclidienne.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c12",
+          "number": 12,
+          "period": "Deuxième période",
+          "title": "Intégration sur un segment et sur un intervalle",
+          "courses": [
+            {
+              "code": "math-c12-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 1,
+              "title": "Fonctions en escalier et fonctions continues par morceaux.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 2,
+              "title": "Intégrale d’une fonction continue par morceaux sur un segment.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 3,
+              "title": "Intégrale fonction de sa borne supérieure.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 4,
+              "title": "Applications de l’intégrale.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 5,
+              "title": "Calcul approché d’intégrales.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 6,
+              "title": "Intégration sur un intervalle.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l07",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 7,
+              "title": "Intégrales généralisées sur [a,+∞[.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l08",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 8,
+              "title": "Intégrabilité sur [a,+∞[.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l09",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 9,
+              "title": "Intégrales généralisées sur un intervalle quelconque.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l10",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 10,
+              "title": "Intégrales absolument convergentes et fonctions intégrables.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c12-l11",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c12",
+              "chapterNumber": 12,
+              "chapterTitle": "Intégration sur un segment et sur un intervalle",
+              "courseNumber": 11,
+              "title": "Intégration des relations de comparaison.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c13",
+          "number": 13,
+          "period": "Deuxième période",
+          "title": "Séries numériques",
+          "courses": [
+            {
+              "code": "math-c13-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c13",
+              "chapterNumber": 13,
+              "chapterTitle": "Séries numériques",
+              "courseNumber": 1,
+              "title": "Convergence et divergence des séries.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c13-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c13",
+              "chapterNumber": 13,
+              "chapterTitle": "Séries numériques",
+              "courseNumber": 2,
+              "title": "Séries à termes positifs.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c13-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c13",
+              "chapterNumber": 13,
+              "chapterTitle": "Séries numériques",
+              "courseNumber": 3,
+              "title": "Séries à termes quelconques.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c14",
+          "number": 14,
+          "period": "Deuxième période",
+          "title": "Fonctions de deux variables",
+          "courses": [
+            {
+              "code": "math-c14-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c14",
+              "chapterNumber": 14,
+              "chapterTitle": "Fonctions de deux variables",
+              "courseNumber": 1,
+              "title": "Fonctions d’une variable réelle à valeurs dans R².",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c14-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c14",
+              "chapterNumber": 14,
+              "chapterTitle": "Fonctions de deux variables",
+              "courseNumber": 2,
+              "title": "Arcs paramétrés plans.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c14-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c14",
+              "chapterNumber": 14,
+              "chapterTitle": "Fonctions de deux variables",
+              "courseNumber": 3,
+              "title": "Fonctions de deux variables.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "math-c15",
+          "number": 15,
+          "period": "Deuxième période",
+          "title": "Dénombrement et probabilités",
+          "courses": [
+            {
+              "code": "math-c15-l01",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 1,
+              "title": "Dénombrement.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c15-l02",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 2,
+              "title": "Probabilité sur un univers fini.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c15-l03",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 3,
+              "title": "Espace probabilisable fini.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c15-l04",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 4,
+              "title": "Espace probabilisé fini.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c15-l05",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 5,
+              "title": "Probabilité conditionnelle et indépendance.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "math-c15-l06",
+              "subject": "s0",
+              "subjectName": "Mathématiques",
+              "period": "Deuxième période",
+              "chapterId": "math-c15",
+              "chapterNumber": 15,
+              "chapterTitle": "Dénombrement et probabilités",
+              "courseNumber": 6,
+              "title": "Variables aléatoires réelles.",
+              "initialStatus": "todo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "name": "Physique",
+      "chapters": [
+        {
+          "id": "phys-c01",
+          "number": 1,
+          "period": "Programme de physique",
+          "title": "Électronique",
+          "courses": [
+            {
+              "code": "phys-c01-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 1,
+              "title": "Lois générales dans le cadre de l’ARQP.",
+              "initialStatus": "done"
+            },
+            {
+              "code": "phys-c01-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 2,
+              "title": "Éléments de circuits linéaires.",
+              "initialStatus": "done"
+            },
+            {
+              "code": "phys-c01-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 3,
+              "title": "Régime transitoire.",
+              "initialStatus": "done"
+            },
+            {
+              "code": "phys-c01-l04",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 4,
+              "title": "Régime sinusoïdal forcé.",
+              "initialStatus": "done"
+            },
+            {
+              "code": "phys-c01-l05",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 5,
+              "title": "Filtrage linéaire.",
+              "initialStatus": "done"
+            },
+            {
+              "code": "phys-c01-l06",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c01",
+              "chapterNumber": 1,
+              "chapterTitle": "Électronique",
+              "courseNumber": 6,
+              "title": "Amplificateur linéaire intégré (ALI).",
+              "initialStatus": "done"
+            }
+          ]
+        },
+        {
+          "id": "phys-c02",
+          "number": 2,
+          "period": "Programme de physique",
+          "title": "Optique",
+          "courses": [
+            {
+              "code": "phys-c02-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Optique",
+              "courseNumber": 1,
+              "title": "Approximation de l’optique géométrique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c02-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Optique",
+              "courseNumber": 2,
+              "title": "Formation des images dans les conditions de Gauss.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c02-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c02",
+              "chapterNumber": 2,
+              "chapterTitle": "Optique",
+              "courseNumber": 3,
+              "title": "Modèles de quelques dispositifs optiques.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "phys-c03",
+          "number": 3,
+          "period": "Programme de physique",
+          "title": "Mécanique",
+          "courses": [
+            {
+              "code": "phys-c03-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 1,
+              "title": "Description et paramétrage du mouvement d’un point.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 2,
+              "title": "Dynamique du point matériel dans un référentiel galiléen – lois de Newton.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 3,
+              "title": "Puissance et travail d’une force – théorème de l’énergie cinétique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l04",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 4,
+              "title": "Mouvement de particules chargées dans des champs électrique et magnétique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l05",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 5,
+              "title": "Oscillateur linéaire à un degré de liberté.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l06",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 6,
+              "title": "Théorème du moment cinétique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l07",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 7,
+              "title": "Mouvements dans un champ de forces centrales conservatives.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c03-l08",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c03",
+              "chapterNumber": 3,
+              "chapterTitle": "Mécanique",
+              "courseNumber": 8,
+              "title": "Dynamique du point matériel dans un référentiel non galiléen.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "phys-c04",
+          "number": 4,
+          "period": "Programme de physique",
+          "title": "Introduction à la physique quantique",
+          "courses": [
+            {
+              "code": "phys-c04-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Introduction à la physique quantique",
+              "courseNumber": 1,
+              "title": "Dualité onde-particule pour la lumière et la matière.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c04-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Introduction à la physique quantique",
+              "courseNumber": 2,
+              "title": "Introduction au formalisme quantique – fonction d’onde et interprétation probabiliste.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c04-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Introduction à la physique quantique",
+              "courseNumber": 3,
+              "title": "Inégalité d’Heisenberg spatiale.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c04-l04",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c04",
+              "chapterNumber": 4,
+              "chapterTitle": "Introduction à la physique quantique",
+              "courseNumber": 4,
+              "title": "Quantification de l’énergie – modèle atomique de Bohr.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "phys-c05",
+          "number": 5,
+          "period": "Programme de physique",
+          "title": "Thermodynamique",
+          "courses": [
+            {
+              "code": "phys-c05-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 1,
+              "title": "Descriptions microscopique et macroscopique d’un système à l’équilibre.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c05-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 2,
+              "title": "Statique des fluides dans un référentiel galiléen.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c05-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 3,
+              "title": "Premier principe de la thermodynamique pour un système fermé.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c05-l04",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 4,
+              "title": "Deuxième principe de la thermodynamique pour un système fermé.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c05-l05",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 5,
+              "title": "Changement de phase d’un corps pur.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c05-l06",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c05",
+              "chapterNumber": 5,
+              "chapterTitle": "Thermodynamique",
+              "courseNumber": 6,
+              "title": "Étude des machines thermiques.",
+              "initialStatus": "todo"
+            }
+          ]
+        },
+        {
+          "id": "phys-c06",
+          "number": 6,
+          "period": "Programme de physique",
+          "title": "Électromagnétisme",
+          "courses": [
+            {
+              "code": "phys-c06-l01",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Électromagnétisme",
+              "courseNumber": 1,
+              "title": "Champs et potentiel électrostatiques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c06-l02",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Électromagnétisme",
+              "courseNumber": 2,
+              "title": "Dipôle électrostatique.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c06-l03",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Électromagnétisme",
+              "courseNumber": 3,
+              "title": "Champs magnétostatiques.",
+              "initialStatus": "todo"
+            },
+            {
+              "code": "phys-c06-l04",
+              "subject": "s1",
+              "subjectName": "Physique",
+              "period": "Programme de physique",
+              "chapterId": "phys-c06",
+              "chapterNumber": 6,
+              "chapterTitle": "Électromagnétisme",
+              "courseNumber": 4,
+              "title": "Dipôle magnétique.",
+              "initialStatus": "todo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
